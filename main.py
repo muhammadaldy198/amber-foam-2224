@@ -1,6 +1,6 @@
 import os
 
-# Challenger: brown-butter baste, nutty foam sets white without flipping.
+# Challenger: brown-butter baste; nutty foam sets white, no flipping.
 TEXT = (
     "Brown 1 tablespoon butter 45 seconds, crack in one egg, baste "
     "90 seconds: nutty foam crisps the lace, sets the white, and "
